@@ -43,6 +43,18 @@ class App extends Component {
 	}
 
 	render() {
+		const path = window.location.pathname.replace(/\/+$/, "");
+
+		if (path === "/portfolio") {
+			return (
+				<div className="App">
+					<Header data={this.state.resumeData.main} />
+					<Portfolio data={this.state.resumeData.portfolio} />
+					<Footer data={this.state.resumeData.main} />
+				</div>
+			);
+		}
+
 		return (
 			<div className="App">
 				<Header data={this.state.resumeData.main} />
