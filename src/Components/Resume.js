@@ -24,7 +24,15 @@ class Resume extends Component {
               {work.title}
               <span>&bull;</span> <em className="date">{work.years}</em>
             </p>
-            <p>{work.description}</p>
+            {Array.isArray(work.description) ? (
+              <ul className="work-bullets">
+                {work.description.map(function (line) {
+                  return <li key={line}>{line}</li>;
+                })}
+              </ul>
+            ) : (
+              <p>{work.description}</p>
+            )}
           </div>
         );
       });

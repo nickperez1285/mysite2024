@@ -49,3 +49,13 @@
 	color: #fff;
 	font-size: 16px;
 }
+
+.work-bullets {
+	margin: 0 0 24px 20px;
+	list-style: disc;
+	text-align: left;
+}
+
+.work-bullets li {
+	margin-bottom: 6px;
+}

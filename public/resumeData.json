@@ -1,18 +1,18 @@
 {
   "main": {
     "name": "Nick Perez",
-     "occupation": "",
-    "description": "Bay Area based Award Winning Full-Stack Web-Developer and Accomplished Businessman",
+    "occupation": "Customer Support & UAS Operations Leader",
+    "description": "FAA Part 107-certified remote pilot and customer operations leader with 10+ years of commercial UAS operations (1,000+ missions) and enterprise customer success experience.",
     "image": "profilepic.jpg",
-    "bio": "         'Hello World'. You have  caught this guy   in the midst of his career journey as he takes on the world  taking with him his skills as a full stack web developer and the knowledge he acquired throughout his years  working in business and marketing . In his most recent adventure he wrapped up a 7 year project as a customer success engineer for  a V.C. startup that helped contribute to the success of almost a dozen companies before  closing up shop . He is is very happy been able to take part in the . Prior to that he was seen working for Open Water  contributing to the  development of code bases for the various startups the company was backing . Over the past he has been given the oppurtunity to code for some amazing companies and startups utlimately finding his niche  coding in Javascript and its framework libaries. He has built everything from  custom API's with node , mobile apps with React Native, and  websites like this one using React. When he wasnt coding on his journey, he was busy performing a variety of roles in sales and marketing . His notes show that he has accumulated over a decades worth of experience within the retail sales and marketing world doing everything from direct sales to store operations to regional management.  Fast forward to today ,  he now finds himself looking for a new path and is currently looking to find a role that allows him to utilize everything he has to offer with both tech and business expertise .  ",
+    "bio": "FAA Part 107-certified remote pilot and customer operations leader with 10+ years of commercial UAS operations (1,000+ missions) and enterprise customer success experience. I managed customer success operations across a $15M+ ARR portfolio, troubleshoot communications, software, cloud and API issues, build runbooks, and partner with Engineering to resolve them. Support leadership: escalation management, team and operator coordination, process improvement, runbooks and incident documentation. UAS and troubleshooting: flight operations, live telemetry, log analysis, RF, GPS, APIs and cloud integrations. Tools: Salesforce, Zendesk, Jira, AWS, GCP, Linux, SQL, Python and JavaScript. Conversational Spanish and Mandarin.",
     "contactmessage": "Feel free to send me an email or text !  ",
     "email": "nickperez1285@gmail.com",
     "phone": "6502742567",
     "address": {
       "street": "",
       "city": "San Francisco",
-      "state": "Ca",
-      "zip": "(Your Zip/Postal Code)"
+      "state": "CA",
+      "zip": ""
     },
     "website": "http://www.nickperez.co",
     "resumedownload": "https://docs.google.com/document/d/1Y5y0jHZL0NQPYE2UfxePJRC3ZhY8spBtQyagM4_PoOA/edit?usp=sharing",
@@ -22,7 +22,6 @@
         "url": "https://www.facebook.com/nick.p.delacruz/",
         "className": "fa fa-facebook"
       },
-
       {
         "name": "linkedin",
         "url": "https://www.linkedin.com/in/nickperez1",
@@ -45,7 +44,7 @@
     "education": [
       {
         "school": "University of San Francisco",
-        "degree": "International Business , Minor Computer Science ",
+        "degree": "B.B.S., International Business; minor in Computer Science & Chinese Studies",
         "graduated": "Dec 2010",
         "description": "3.7 GPA "
       }
@@ -53,72 +52,95 @@
     "work": [
       {
         "company": "Bolero Tech",
-        "title": "Customer Success Engineer  ",
-        "years": " Jul. 2016 -Mar. 2024 ",
-        "description": " Directly supported the integration of  web application software and provided instructional training on their use"
+        "title": "Customer Success Manager / Technical Operations",
+        "years": "Jul 2022 – May 2025",
+        "description": [
+          "Managed customer success operations across a $15M+ ARR enterprise and mid-market portfolio.",
+          "Used logs, telemetry and API responses to speed resolution of workflow, platform and connectivity issues.",
+          "Partnered with Engineering on reliability, data accuracy and integrations; wrote troubleshooting guides and repeatable runbooks."
+        ]
+      },
+      {
+        "company": "Simply Positivity",
+        "title": "UAS Pilot / Drone Operations Specialist",
+        "years": "Jan 2015 – Present",
+        "description": [
+          "Operate as Remote Pilot-in-Command under FAA Part 107; support 1,000+ commercial missions.",
+          "Coordinate multi-operator scheduling and multi-site activity; assess airspace, site and mission risk.",
+          "Monitor telemetry and system health, troubleshoot RF, GPS and communications faults, and keep flight and incident records.",
+          "Deliver infrastructure, public-sector mapping, inspection and situational-awareness projects."
+        ]
+      },
+      {
+        "company": "HappyCo",
+        "title": "Customer Success Manager",
+        "years": "Feb 2020 – Jun 2022",
+        "description": [
+          "Led onboarding and deployment of web and mobile platforms.",
+          "Triaged complex configuration and integration issues with Engineering, keeping stakeholders informed through resolution.",
+          "Turned recurring customer feedback into system and process improvements."
+        ]
+      },
+      {
+        "company": "Solar Survey",
+        "title": "Solar Survey Technician",
+        "years": "Feb 2026 – Present",
+        "description": [
+          "Perform field site surveys and document findings for design and installation teams."
+        ]
       },
       {
         "company": "Open Water",
-        "title": "Full Stack Developer ",
-        "years": "Jun. 2020 - Jun. 2022",
-        "description": "Develop ecommerce platform for mobile apps. Technologies used inlcude : React, React Native , Node, Aloglia, Firebase, Stripe, Square, Postmates, "
+        "title": "Software Engineer",
+        "years": "Jun 2017 – Dec 2019",
+        "description": [
+          "Built API integrations, debugged distributed cloud systems and helped Support teams diagnose reliability issues."
+        ]
       },
       {
-        "company": "Happy Inspector",
-        "title": "Full Stack  Developer",
-        "years": " Oct. 2018 – May.2020",
-        "description": "Contributed towards development of backend and frontend codebases  rebuilding  and later maintaining company website , mobile app , and internal applications .Technolgies used include: Ruby on Rails ,React, Javscript , Node, AWS, HTML , CSS, "
-      },
-      {
-        "company": "Order Ahead",
-        "title": "Customer Success Engineer",
-        "years": "Jun.  2017 – Oct.  2018",
-        "description": "Assisted clients during onboarding process of company's product within client websites and mobile apps"
-      },
-      {
-        "company": "Louis Vuitton",
-        "title": "Operations Lead",
-        "years": "Dec 2017- Jun 2019",
-        "description": "Managed all back-of-house support operations , performed sales duties , and acted as Mandarin translator "
+        "company": "Microsoft",
+        "title": "Regional Marketing Manager",
+        "years": "Aug 2008 – May 2012",
+        "description": [
+          "Directed multi-state teams across 20 universities, coordinating schedules, projects and execution."
+        ]
       }
     ],
     "skills": [
-     
       {
-        "name": "Javascript",
-        "level": "90%"
-      },
-      {
-        "name": "ReactJs",
-        "level": "95%"
-      },
-      {
-        "name": "Redux",
-        "level": "90%"
-      },
-      {
-        "name": "Node",
+        "name": "Salesforce",
         "level": "80%"
       },
       {
-        "name": "CSS3",
-        "level": "75%"
-      },
-      {
-        "name": "HTML5",
+        "name": "Zendesk",
         "level": "80%"
       },
-
       {
-        "name": "Ruby",
-        "level": "75%"
-      },
-      {
-        "name": "Git",
-        "level": "90%"
+        "name": "Jira",
+        "level": "80%"
       },
       {
         "name": "AWS",
+        "level": "80%"
+      },
+      {
+        "name": "GCP",
+        "level": "80%"
+      },
+      {
+        "name": "Linux",
+        "level": "80%"
+      },
+      {
+        "name": "SQL",
+        "level": "80%"
+      },
+      {
+        "name": "Python",
+        "level": "80%"
+      },
+      {
+        "name": "JavaScript",
         "level": "80%"
       }
     ]
@@ -170,6 +192,5 @@
         "user": "AngelHack - http://nickperez1285.github.io/website-files/ah2Know.jpg"
       }
     ]
-
   }
 }
