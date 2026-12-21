@@ -9,6 +9,7 @@ import Resume from "./Components/Resume";
 import Contact from "./Components/Contact";
 import Portfolio from "./Components/Portfolio";
 import Testimonials from "./Components/Testimonials";
+import AerialGallery from "./Components/AerialGallery";
 
 
 class App extends Component {
@@ -49,6 +50,7 @@ class App extends Component {
 			return (
 				<div className="App">
 					<Header data={this.state.resumeData.main} />
+					<AerialGallery />
 					<Portfolio data={this.state.resumeData.portfolio} />
 					<Footer data={this.state.resumeData.main} />
 				</div>
