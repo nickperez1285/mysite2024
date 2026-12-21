@@ -1,6 +1,6 @@
 import React from "react";
 
-const COUNT = 45;
+const COUNT = 44;
 const photos = Array.from({ length: COUNT }, (_, i) => {
 	const n = String(i + 1).padStart(2, "0");
 	return `/images/aerial/aerial-${n}.jpg`;
@@ -14,7 +14,14 @@ function AerialGallery() {
 				{photos.map(function (src, i) {
 					return (
 						<a key={src} href={src} target="_blank" rel="noopener noreferrer">
-							<img src={src} alt={"Aerial photo " + (i + 1)} loading="lazy" />
+							<img
+								src={src}
+								alt={"Aerial photo " + (i + 1)}
+								loading="lazy"
+								onError={function (e) {
+									e.target.parentNode.style.display = "none";
+								}}
+							/>
 						</a>
 					);
 				})}
