@@ -32,7 +32,7 @@ const Slideshow = ({ slides }) => {
 	// 	setLoad(true);
 	// };
 	return (
-		<CarouselProvider isPlaying="true" interval="3000" naturalSlideWidth={50} naturalSlideHeight={55} totalSlides={4}>
+		<CarouselProvider isPlaying="true" interval="3000" naturalSlideWidth={50} naturalSlideHeight={55} totalSlides={5}>
 			<Slider style={{ height: 300 }} classNameAnimation="translateX">
 				<Slide index={0}>
 					<img className="sliderImage" src={"/images/portfolio/hack2.jpg"} />

@@ -141,7 +141,7 @@ class Header extends React.Component {
             alignSelf: "center",
           }}
         >
-          <img src={"images/portfolio/hack2.jpg"} />
+          <img src={"/images/portfolio/hack2.jpg"} />
 
           {/* <Slideshow slides={defaultSlides} /> */}
         </div>
