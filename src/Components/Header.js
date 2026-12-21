@@ -25,7 +25,7 @@ class Header extends React.Component {
       var occupation = this.props.data.occupation;
       var description = this.props.data.description;
       var city = this.props.data.address.city;
-      var image1 = <img src={"images/portfolio/cars.png"} />;
+      var image1 = <img src={"/images/portfolio/cars.png"} />;
 
       var networks = this.props.data.social.map(function (network) {
         return (
