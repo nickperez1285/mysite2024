@@ -49,7 +49,9 @@ class App extends Component {
 		if (path === "/portfolio") {
 			return (
 				<div className="App">
-					<Header data={this.state.resumeData.main} />
+					<nav className="portfolio-bar">
+						<a href="/">&larr; nickperez.co</a>
+					</nav>
 					<AerialGallery />
 					<Portfolio data={this.state.resumeData.portfolio} />
 					<Footer data={this.state.resumeData.main} />
