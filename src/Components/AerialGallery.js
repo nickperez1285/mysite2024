@@ -1,6 +1,6 @@
 import React from "react";
 
-const imageNumbers = [2, 4, 7, 9, 10, 12, 14, 15, 16, 17, 18, 19, 21, 26, 27, 28, 29, 31, 39, 40, 43, 44, 45, 46];
+const imageNumbers = [4, 7, 9, 10, 12, 14, 15, 16, 17, 18, 19, 21, 26, 27, 28, 29, 31, 39, 40, 43, 44, 45, 46];
 const photos = imageNumbers.map((n) => {
 	const padded = String(n).padStart(2, "0");
 	return `/images/aerial/aerial-${padded}.jpg`;
