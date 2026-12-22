@@ -177,12 +177,6 @@
         "url": "https://porchpobox.com"
       },
       {
-        "title": "Aerial Photography",
-        "category": "Professional aerial drone photography capturing high-resolution imagery from multiple perspectives and altitudes.",
-        "image": "2.jpg",
-        "url": "/portfolio"
-      },
-      {
         "title": "Node API",
         "category": "Classic todo list RESTful API with CRUD routes for todos and users. Also integrates authentication with JWT and Bcrypt ",
         "image": "api.png",
