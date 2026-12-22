@@ -75,9 +75,7 @@ class Header extends React.Component {
               <span>{occupation}</span> <i>{description}</i>
             </h3>
             <hr />
-            <div style={{ height: 200 }}>
-              <Slideshow slides={defaultSlides} />
-            </div>
+            <Slideshow slides={defaultSlides} />
           </div>
         </div>
 
