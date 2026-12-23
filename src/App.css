@@ -21,6 +21,29 @@
 	padding-top: 96px;
 }
 
+.projects-page #portfolio-wrapper {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 32px;
+}
+
+.projects-page #portfolio-wrapper::before,
+.projects-page #portfolio-wrapper::after {
+	display: none;
+}
+
+.projects-page #portfolio-wrapper .portfolio-item {
+	width: auto;
+	float: none;
+	margin: 0;
+}
+
+@media (max-width: 640px) {
+	.projects-page #portfolio-wrapper {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
 .aerial-grid {
 	display: grid;
 	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -133,15 +156,11 @@
 }
 
 .hero-carousel-dots {
-	position: absolute;
-	padding-top: 24px;
-	background: linear-gradient(to top, rgba(0, 0, 0, 0.45), transparent);
-	left: 0;
-	right: 0;
-	bottom: 12px;
 	display: flex;
 	justify-content: center;
-	gap: 4px;
+	gap: 8px;
+	padding: 12px 0;
+	background: #111;
 }
 
 .hero-carousel-dots button {
@@ -257,7 +276,7 @@ h3 {
 header {
 	height: auto;
 	min-height: 0;
-	padding: 96px 24px 72px;
+	padding: 96px 24px 120px;
 	background:
 		linear-gradient(180deg, rgba(11, 11, 12, 0.55) 0%, rgba(11, 11, 12, 0.92) 100%),
 		#161415 url(/images/header-background.jpg) no-repeat center / cover;
