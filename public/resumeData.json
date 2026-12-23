@@ -4,7 +4,7 @@
     "occupation": "Customer Support & UAS Operations Leader",
     "description": "FAA Part 107-certified remote pilot and customer operations leader with 10+ years of commercial UAS operations (1,000+ missions) and enterprise customer success experience.",
     "image": "profilepic.jpg",
-    "bio": "FAA Part 107-certified remote pilot and customer operations leader with 10+ years of commercial UAS operations (1,000+ missions) and enterprise customer success experience. I managed customer success operations across a $15M+ ARR portfolio, troubleshoot communications, software, cloud and API issues, build runbooks, and partner with Engineering to resolve them. Support leadership: escalation management, team and operator coordination, process improvement, runbooks and incident documentation. UAS and troubleshooting: flight operations, live telemetry, log analysis, RF, GPS, APIs and cloud integrations. Tools: Salesforce, Zendesk, Jira, AWS, GCP, Linux, SQL, Python and JavaScript. Conversational Spanish and Mandarin.",
+    "bio": "FAA Part 107-certified remote pilot and customer operations leader with 10+ years of commercial UAS operations (1,000+ missions) and enterprise customer success experience. I managed customer success operations across a $15M+ ARR portfolio, troubleshoot communications, software, cloud and API issues, build runbooks, partner with Engineering to resolve them, and apply AI to customer support. Support leadership: AI-assisted customer support, escalation management, team and operator coordination, process improvement, runbooks and incident documentation. UAS and troubleshooting: flight operations, live telemetry, log analysis, RF, GPS, APIs and cloud integrations. Tools: Salesforce, Zendesk, Jira, AWS, GCP, Linux, SQL, Python and JavaScript. TOEFL certified instructor. Conversational Mandarin; elementary Spanish.",
     "contactmessage": "Feel free to send me an email or text !  ",
     "email": "nickperez1285@gmail.com",
     "phone": "6502742567",
@@ -15,7 +15,7 @@
       "zip": ""
     },
     "website": "http://www.nickperez.co",
-    "resumedownload": "https://docs.google.com/document/d/1Y5y0jHZL0NQPYE2UfxePJRC3ZhY8spBtQyagM4_PoOA/edit?usp=sharing",
+    "resumedownload": "/Nick-Perez-Resume.pdf",
     "social": [
       {
         "name": "facebook",
@@ -44,25 +44,34 @@
     "education": [
       {
         "school": "University of San Francisco",
-        "degree": "B.B.S., International Business; minor in Computer Science & Chinese Studies",
-        "graduated": "Dec 2010",
-        "description": "3.7 GPA "
+        "degree": "B.S., International Business; minor in Computer Science & Chinese Studies",
+        "graduated": "2010",
+        "description": "TOEFL Certified Instructor. Conversational Mandarin; elementary Spanish"
       }
     ],
     "work": [
       {
-        "company": "Bolero Tech",
-        "title": "Customer Success Manager / Technical Operations",
-        "years": "Jul 2022 – May 2025",
+        "company": "Solar Survey",
+        "title": "Solar Survey Technician & Drone Operator",
+        "years": "Feb 2026 – Present",
         "description": [
-          "Managed customer success operations across a $15M+ ARR enterprise and mid-market portfolio.",
-          "Used logs, telemetry and API responses to speed resolution of workflow, platform and connectivity issues.",
-          "Partnered with Engineering on reliability, data accuracy and integrations; wrote troubleshooting guides and repeatable runbooks."
+          "Assess residential and utility-scale solar sites; capture imagery, thermal data and structural measurements."
+        ]
+      },
+      {
+        "company": "PorchPOBox",
+        "title": "Founder & Operations Lead",
+        "years": "Aug 2025 – Present",
+        "description": [
+          "Use AI to automate and respond to customer support inquiries.",
+          "Built a secure package delivery and pickup platform; lead product, operations and customer success.",
+          "Coordinate vendor onboarding, notifications, payments, cloud services and integrations.",
+          "Use automation, operational metrics and customer feedback to improve service and partner performance."
         ]
       },
       {
         "company": "Simply Positivity",
-        "title": "UAS Pilot / Drone Operations Specialist",
+        "title": "UAS Operator",
         "years": "Jan 2015 – Present",
         "description": [
           "Operate as Remote Pilot-in-Command under FAA Part 107; support 1,000+ commercial missions.",
@@ -72,9 +81,20 @@
         ]
       },
       {
+        "company": "Bolero Tech",
+        "title": "Customer Success Manager",
+        "years": "Aug 2022 – May 2025",
+        "description": [
+          "Reduced manual onboarding effort about 30% through workflow automation and process standardization.",
+          "Managed customer success operations across a $15M+ ARR enterprise and mid-market portfolio.",
+          "Used logs, telemetry and API responses to speed resolution of workflow, platform and connectivity issues.",
+          "Partnered with Engineering on reliability, data accuracy and integrations; wrote troubleshooting guides and repeatable runbooks."
+        ]
+      },
+      {
         "company": "HappyCo",
         "title": "Customer Success Manager",
-        "years": "Feb 2020 – Jun 2022",
+        "years": "Aug 2019 – Dec 2022",
         "description": [
           "Led onboarding and deployment of web and mobile platforms.",
           "Triaged complex configuration and integration issues with Engineering, keeping stakeholders informed through resolution.",
@@ -82,26 +102,35 @@
         ]
       },
       {
-        "company": "Solar Survey",
-        "title": "Solar Survey Technician",
-        "years": "Feb 2026 – Present",
-        "description": [
-          "Perform field site surveys and document findings for design and installation teams."
-        ]
-      },
-      {
         "company": "Open Water",
         "title": "Software Engineer",
-        "years": "Jun 2017 – Dec 2019",
+        "years": "Aug 2017 – Aug 2019",
         "description": [
           "Built API integrations, debugged distributed cloud systems and helped Support teams diagnose reliability issues."
         ]
       },
       {
+        "company": "Louis Vuitton",
+        "title": "Operations Specialist",
+        "years": "Aug 2014 – Aug 2017",
+        "description": [
+          "Managed inventory control, shipping, receiving and nationwide product distribution."
+        ]
+      },
+      {
+        "company": "Saks Fifth Avenue",
+        "title": "Operational Specialist",
+        "years": "2011 – 2014",
+        "description": [
+          "Ran warehouse operations; trained new hires on inventory, shipments and manifest reconciliation."
+        ]
+      },
+      {
         "company": "Microsoft",
         "title": "Regional Marketing Manager",
-        "years": "Aug 2008 – May 2012",
+        "years": "Aug 2008 – Aug 2012",
         "description": [
+          "Trained people to understand and promote the advantages of Windows.",
           "Directed multi-state teams across 20 universities, coordinating schedules, projects and execution."
         ]
       }
