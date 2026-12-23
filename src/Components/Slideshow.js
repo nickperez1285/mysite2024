@@ -1,69 +1,86 @@
-import React, { useState, useEffect } from "react";
-import ReactDOM from "react-dom";
-// import "react-slideshow-image/dist/styles.css";
-// import Carousel from "react-bootstrap/Carousel";
-// import React from "react";
-import { CarouselProvider, Slider, Slide, ButtonBack, ButtonNext } from "pure-react-carousel";
-import "pure-react-carousel/dist/react-carousel.es.css";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 
-const Slideshow = ({ slides }) => {
-	// images / portfolio / cars.png;
-	// const slideImages = [
-	// 	"/images/portfolio/hack1.jpg",
-	// 	"/images/portfolio/hack2.jpg",
-	// 	"/images/portfolio/hack3.jpg",
-	// 	"/images/portfolio/hack2.jpg",
-	// ];
-	// const [curr, setCurr] = useState(0);
-	// const [loaded, setLoad] = useState(false);
-	// const { length } = slides;
+const AUTOPLAY_MS = 4500;
 
-	// const goToNext = () => {
-	// 	setCurr(curr === length - 1 ? 0 : curr + 1);
-	// };
+const Slideshow = ({ slides = [] }) => {
+	const trackRef = useRef(null);
+	const [index, setIndex] = useState(0);
+	const [paused, setPaused] = useState(false);
+	const count = slides.length;
 
-	// useEffect(() => {
-	// 	setTimeout(goToNext, 2500);
-	// });
-	// if (!Array.isArray(slides) || slides.length <= 0) {
-	// 	return null;
-	// }
-	// const ready = () => {
-	// 	setLoad(true);
-	// };
-	return (
-		<CarouselProvider isPlaying="true" interval="3000" naturalSlideWidth={50} naturalSlideHeight={55} totalSlides={4}>
-			<Slider style={{ height: 300 }} classNameAnimation="translateX">
-				<Slide index={0}>
-					<img className="sliderImage" src={"/images/portfolio/hack2.jpg"} />
-				</Slide>
-				<Slide index={1}>
-					<img className="sliderImage" src={"/images/portfolio/hack3.jpg"} />
-				</Slide>
-				<Slide index={2}>
-					<img className="sliderImage" src={"/images/portfolio/hack4.jpg"} />
-				</Slide>
-				<Slide index={3}>
-					<img className="sliderImage" src={"/images/portfolio/hack5.jpg"} />
-				</Slide>
-				<Slide index={4}>
-					<img className="sliderImage" src={"/images/portfolio/hack1.jpg"} />
-				</Slide>
-			</Slider>
-		</CarouselProvider>
+	const goTo = useCallback(
+		(i) => {
+			const track = trackRef.current;
+			if (!track || !count) return;
+			const next = (i + count) % count;
+			track.scrollTo({ left: next * track.clientWidth, behavior: "smooth" });
+			setIndex(next);
+		},
+		[count]
 	);
-	// <section className="slider">
-	// 	{slides.map((s, i) => (
-	// 		<div className={i === curr ? "slide active" : "slide"} key={s.title}>
-	// 			{i === curr && <img className="slideImage" src={s.image} />}
 
-	// 			<h2>{s.title}</h2>
-	// 			<h3>{s.subtitle}</h3>
-	// 		</div>
-	// 	))}
-	// </section>
-	// );
+	const onScroll = () => {
+		const track = trackRef.current;
+		if (!track) return;
+		const i = Math.round(track.scrollLeft / track.clientWidth);
+		if (i !== index) setIndex(i);
+	};
+
+	useEffect(() => {
+		const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+		if (paused || reduceMotion || count < 2) return undefined;
+		const id = setTimeout(() => goTo(index + 1), AUTOPLAY_MS);
+		return () => clearTimeout(id);
+	}, [index, paused, count, goTo]);
+
+	if (!count) return null;
+
+	return (
+		<div
+			className="hero-carousel"
+			role="region"
+			aria-roledescription="carousel"
+			aria-label="Hackathon wins"
+			onMouseEnter={() => setPaused(true)}
+			onMouseLeave={() => setPaused(false)}
+			onTouchStart={() => setPaused(true)}
+			onFocus={() => setPaused(true)}
+			onBlur={() => setPaused(false)}
+		>
+			<div className="hero-carousel-track" ref={trackRef} onScroll={onScroll}>
+				{slides.map((s, i) => (
+					<figure
+						className="hero-carousel-slide"
+						key={s.title}
+						aria-hidden={i !== index}
+						aria-label={`${i + 1} of ${count}`}
+					>
+						<img src={"/" + s.image.replace(/^\//, "")} alt={s.title} loading={i === 0 ? "eager" : "lazy"} draggable="false" />
+					</figure>
+				))}
+			</div>
+
+			<button type="button" className="hero-carousel-arrow prev" aria-label="Previous slide" onClick={() => goTo(index - 1)}>
+				&#8249;
+			</button>
+			<button type="button" className="hero-carousel-arrow next" aria-label="Next slide" onClick={() => goTo(index + 1)}>
+				&#8250;
+			</button>
+
+			<div className="hero-carousel-dots">
+				{slides.map((s, i) => (
+					<button
+						type="button"
+						key={s.title}
+						className={i === index ? "active" : ""}
+						aria-label={`Go to slide ${i + 1}`}
+						aria-current={i === index}
+						onClick={() => goTo(i)}
+					/>
+				))}
+			</div>
+		</div>
+	);
 };
-// }
 
 export default Slideshow;

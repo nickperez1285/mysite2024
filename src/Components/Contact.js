@@ -93,7 +93,7 @@ class Contact extends Component {
                   <span id="image-loader">
                     <img
                       alt=""
-                      src="images/loader.gif"
+                      src="/images/loader.gif"
                     />
                   </span>
                 </div>

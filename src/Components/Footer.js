@@ -21,7 +21,7 @@ class Footer extends Component {
 						<ul className="social-links">{networks}</ul>
 
 						<ul className="copyright">
-							<li>&copy; Copyright 2020 Nick Perez</li>
+							<li>&copy; Copyright 2026 Nick Perez</li>
 						</ul>
 					</div>
 					<div id="go-top">
