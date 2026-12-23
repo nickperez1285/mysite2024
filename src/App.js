@@ -46,6 +46,20 @@ class App extends Component {
 	render() {
 		const path = window.location.pathname.replace(/\/+$/, "");
 
+		if (path === "/projects") {
+			return (
+				<div className="App">
+					<nav className="portfolio-bar">
+						<a href="/">&larr; nickperez.co</a>
+					</nav>
+					<div className="projects-page">
+						<Portfolio data={this.state.resumeData.portfolio} />
+					</div>
+					<Footer data={this.state.resumeData.main} />
+				</div>
+			);
+		}
+
 		if (path === "/portfolio") {
 			return (
 				<div className="App">
@@ -53,7 +67,6 @@ class App extends Component {
 						<a href="/">&larr; nickperez.co</a>
 					</nav>
 					<AerialGallery />
-					<Portfolio data={this.state.resumeData.portfolio} />
 					<Footer data={this.state.resumeData.main} />
 				</div>
 			);
@@ -64,7 +77,6 @@ class App extends Component {
 				<Header data={this.state.resumeData.main} />
 				<About data={this.state.resumeData.main} />
 				<Resume data={this.state.resumeData.resume} />
-				<Portfolio data={this.state.resumeData.portfolio} />
 				<Testimonials data={this.state.resumeData.testimonials} />
 
 				<Contact data={this.state.resumeData.main} />

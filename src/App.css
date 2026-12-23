@@ -9,6 +9,18 @@
 	margin-bottom: 36px;
 }
 
+.aerial-video {
+	display: block;
+	width: 100%;
+	max-width: 800px;
+	height: auto;
+	margin: 0 auto 48px;
+}
+
+.projects-page {
+	padding-top: 96px;
+}
+
 .aerial-grid {
 	display: grid;
 	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));

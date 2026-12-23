@@ -46,7 +46,7 @@ class Header extends React.Component {
               </a>
             </li>
             <li>
-              <a className="smoothscroll" href="#portfolio">
+              <a href="/projects">
                 Projects
               </a>
             </li>
