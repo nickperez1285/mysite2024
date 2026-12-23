@@ -11,7 +11,7 @@ function AerialGallery() {
 		<section id="aerial" className="aerial-gallery">
 			<h1>Aerial Portfolio</h1>
 			<div className="aerial-video-container">
-				<video width="800" height="450" controls style={{ display: "block", margin: "0 auto 48px" }}>
+				<video className="aerial-video" controls playsInline preload="metadata">
 					<source src="/movies/sunset_with_music.mp4" type="video/mp4" />
 					Your browser does not support the video tag.
 				</video>
