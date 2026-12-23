@@ -174,3 +174,26 @@
 		display: none;
 	}
 }
+
+.work-bullets {
+	margin: 0 0 24px 20px;
+	list-style: disc;
+	text-align: left;
+}
+
+.work-bullets li {
+	margin-bottom: 6px;
+}
+
+.work-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0 40px;
+	align-items: start;
+}
+
+@media (max-width: 767px) {
+	.work-grid {
+		grid-template-columns: 1fr;
+	}
+}

@@ -1,11 +1,11 @@
 {
   "main": {
     "name": "Nick Perez",
-    "occupation": "FAA Part 107-Certified Remote Pilot & Customer Operations Leader",
+    "occupation": "Customer Support & UAS Operations Leader",
     "description": "FAA Part 107-certified remote pilot and customer operations leader with 10+ years of commercial UAS operations (1,000+ missions) and enterprise customer success experience.",
     "image": "profilepic.jpg",
-    "bio": "FAA Part 107-certified remote pilot and customer operations leader with 10+ years of commercial UAS operations (1,000+ missions) and enterprise customer success experience. Managed customer success operations across a $15M+ ARR portfolio. Troubleshoots communications, software, cloud and API issues, builds runbooks, and partners with Engineering to resolve them. Applies AI to customer support.",
-    "contactmessage": "Feel free to send me an email or text!",
+    "bio": "FAA Part 107-certified remote pilot and customer operations leader with 10+ years of commercial UAS operations (1,000+ missions) and enterprise customer success experience. I managed customer success operations across a $15M+ ARR portfolio, troubleshoot communications, software, cloud and API issues, build runbooks, partner with Engineering to resolve them, and apply AI to customer support. Support leadership: AI-assisted customer support, escalation management, team and operator coordination, process improvement, runbooks and incident documentation. UAS and troubleshooting: flight operations, live telemetry, log analysis, RF, GPS, APIs and cloud integrations. Tools: Salesforce, Zendesk, Jira, AWS, GCP, Linux, SQL, Python and JavaScript. TOEFL certified instructor. Conversational Mandarin; elementary Spanish.",
+    "contactmessage": "Feel free to send me an email or text !  ",
     "email": "nickperez1285@gmail.com",
     "phone": "6502742567",
     "address": {
@@ -15,7 +15,7 @@
       "zip": ""
     },
     "website": "http://www.nickperez.co",
-    "resumedownload": "https://github.com/nickperez1285/work/blob/main/Nick-Perez-Resume-Skydio(3).docx",
+    "resumedownload": "/Nick-Perez-Resume.pdf",
     "social": [
       {
         "name": "facebook",
@@ -44,7 +44,7 @@
     "education": [
       {
         "school": "University of San Francisco",
-        "degree": "B.S., International Business; Minor in Computer Science & Chinese Studies",
+        "degree": "B.S., International Business; minor in Computer Science & Chinese Studies",
         "graduated": "2010",
         "description": "TOEFL Certified Instructor. Conversational Mandarin; elementary Spanish"
       }
@@ -54,69 +54,95 @@
         "company": "Solar Survey",
         "title": "Solar Survey Technician & Drone Operator",
         "years": "Feb 2026 – Present",
-        "description": "Assess residential and utility-scale solar sites; capture imagery, thermal data and structural measurements."
+        "description": [
+          "Assess residential and utility-scale solar sites; capture imagery, thermal data and structural measurements."
+        ]
       },
       {
         "company": "PorchPOBox",
         "title": "Founder & Operations Lead",
         "years": "Aug 2025 – Present",
-        "description": "Use AI to automate and respond to customer support inquiries. Built a secure package delivery and pickup platform; lead product, operations and customer success. Coordinate vendor onboarding, notifications, payments, cloud services and integrations."
+        "description": [
+          "Use AI to automate and respond to customer support inquiries.",
+          "Built a secure package delivery and pickup platform; lead product, operations and customer success.",
+          "Coordinate vendor onboarding, notifications, payments, cloud services and integrations.",
+          "Use automation, operational metrics and customer feedback to improve service and partner performance."
+        ]
       },
       {
         "company": "Simply Positivity",
         "title": "UAS Operator",
         "years": "Jan 2015 – Present",
-        "description": "Operate as Remote Pilot-in-Command under FAA Part 107; support 1,000+ commercial missions. Coordinate multi-operator scheduling and multi-site activity; assess airspace, site and mission risk. Monitor telemetry and system health, troubleshoot RF, GPS and communications faults, and keep flight and incident records."
+        "description": [
+          "Operate as Remote Pilot-in-Command under FAA Part 107; support 1,000+ commercial missions.",
+          "Coordinate multi-operator scheduling and multi-site activity; assess airspace, site and mission risk.",
+          "Monitor telemetry and system health, troubleshoot RF, GPS and communications faults, and keep flight and incident records.",
+          "Deliver infrastructure, public-sector mapping, inspection and situational-awareness projects."
+        ]
       },
       {
         "company": "Bolero Tech",
         "title": "Customer Success Manager",
         "years": "Aug 2022 – May 2025",
-        "description": "Reduced manual onboarding effort about 30% through workflow automation and process standardization. Managed customer success operations across a $15M+ ARR enterprise and mid-market portfolio. Used logs, telemetry and API responses to speed resolution of workflow, platform and connectivity issues."
+        "description": [
+          "Reduced manual onboarding effort about 30% through workflow automation and process standardization.",
+          "Managed customer success operations across a $15M+ ARR enterprise and mid-market portfolio.",
+          "Used logs, telemetry and API responses to speed resolution of workflow, platform and connectivity issues.",
+          "Partnered with Engineering on reliability, data accuracy and integrations; wrote troubleshooting guides and repeatable runbooks."
+        ]
       },
       {
         "company": "HappyCo",
         "title": "Customer Success Manager",
         "years": "Aug 2019 – Dec 2022",
-        "description": "Led onboarding and deployment of web and mobile platforms. Triaged complex configuration and integration issues with Engineering, keeping stakeholders informed through resolution. Turned recurring customer feedback into system and process improvements."
+        "description": [
+          "Led onboarding and deployment of web and mobile platforms.",
+          "Triaged complex configuration and integration issues with Engineering, keeping stakeholders informed through resolution.",
+          "Turned recurring customer feedback into system and process improvements."
+        ]
       },
       {
         "company": "Open Water",
         "title": "Software Engineer",
         "years": "Aug 2017 – Aug 2019",
-        "description": "Built API integrations, debugged distributed cloud systems and helped Support teams diagnose reliability issues."
+        "description": [
+          "Built API integrations, debugged distributed cloud systems and helped Support teams diagnose reliability issues."
+        ]
       },
       {
         "company": "Louis Vuitton",
         "title": "Operations Specialist",
         "years": "Aug 2014 – Aug 2017",
-        "description": "Managed inventory control, shipping, receiving and nationwide product distribution."
+        "description": [
+          "Managed inventory control, shipping, receiving and nationwide product distribution."
+        ]
       },
       {
         "company": "Saks Fifth Avenue",
         "title": "Operational Specialist",
         "years": "2011 – 2014",
-        "description": "Ran warehouse operations; trained new hires on inventory, shipments and manifest reconciliation."
+        "description": [
+          "Ran warehouse operations; trained new hires on inventory, shipments and manifest reconciliation."
+        ]
       },
       {
         "company": "Microsoft",
         "title": "Regional Marketing Manager",
         "years": "Aug 2008 – Aug 2012",
-        "description": "Trained people to understand and promote the advantages of Windows. Directed multi-state teams across 20 universities, coordinating schedules, projects and execution."
+        "description": [
+          "Trained people to understand and promote the advantages of Windows.",
+          "Directed multi-state teams across 20 universities, coordinating schedules, projects and execution."
+        ]
       }
     ],
     "skills": [
       {
-        "name": "AI-assisted customer support",
-        "level": "90%"
-      },
-      {
         "name": "Salesforce",
-        "level": "85%"
+        "level": "80%"
       },
       {
         "name": "Zendesk",
-        "level": "85%"
+        "level": "80%"
       },
       {
         "name": "Jira",
@@ -128,7 +154,15 @@
       },
       {
         "name": "GCP",
-        "level": "75%"
+        "level": "80%"
+      },
+      {
+        "name": "Linux",
+        "level": "80%"
+      },
+      {
+        "name": "SQL",
+        "level": "80%"
       },
       {
         "name": "Python",
@@ -137,22 +171,6 @@
       {
         "name": "JavaScript",
         "level": "80%"
-      },
-      {
-        "name": "SQL",
-        "level": "75%"
-      },
-      {
-        "name": "Linux",
-        "level": "75%"
-      },
-      {
-        "name": "UAS/Drone Operations",
-        "level": "95%"
-      },
-      {
-        "name": "FAA Part 107 Certified Pilot",
-        "level": "95%"
       }
     ]
   },
@@ -171,10 +189,10 @@
         "url": "https://react-bookshop.vercel.app/"
       },
       {
-        "title": "PorchPOBox",
-        "category": "AI-powered package delivery and customer support platform. Founded and built as a full-stack solution for secure package pickup/delivery with automated customer support.",
-        "image": "porchpobox.png",
-        "url": "https://porchpobox.com"
+        "title": "LESS Fun Site",
+        "category": "Site made to demonstrate  mobile first methods and LESS stylesheets. Site viewable with any device, in any orientation, while maintaining design consistancy ",
+        "image": "dom2.png",
+        "url": "https://www.nickperez.co/projects/LESS/index.html"
       },
       {
         "title": "Node API",
@@ -203,6 +221,5 @@
         "user": "AngelHack - http://nickperez1285.github.io/website-files/ah2Know.jpg"
       }
     ]
-
   }
 }
